@@ -1,5 +1,13 @@
-Main Strategies -  
+** This is under construction **
 
-Guide - 
 
-HowTos -
+#Main Strategies#
+
+#Guide#
+
+#HowTos#
+
+# Wiki Contribution #
+When you want to contribute to the wiki follow :
+
+1. Crate a file with `.md` extension

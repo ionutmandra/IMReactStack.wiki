@@ -1,1 +1,3 @@
-Welcome to the IMReactStack wiki! 
+Main Strategies -  
+Guide - 
+HowTos -
